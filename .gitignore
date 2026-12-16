@@ -1,1 +1,24 @@
-.git
+# Dependencies (installed by `npm ci` during the Netlify build)
+node_modules/
+
+# Build output (Netlify builds web/dist on every deploy)
+web/dist/
+dist/
+
+# Nix build output
+result
+result-*
+
+# Local env and secrets
+.env
+.env.*
+
+# Firebase exports and debug logs (may contain user data)
+*-export.json
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
