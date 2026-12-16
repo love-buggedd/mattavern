@@ -28,7 +28,8 @@
       "description": "I don't even know what this is. - Matt",
       "aliases": [
         "A Difficult Game About Climbing"
-      ]
+      ],
+      "icon": "assets/page/games/icons/adgac.webp"
     },
     {
       "id": "anton-blast",
@@ -38,7 +39,8 @@
       "description": "Pretty sure this is a platformer game about a brutish dude.",
       "aliases": [
         "Antonblast"
-      ]
+      ],
+      "icon": "assets/page/games/icons/anton-blast.webp"
     },
     {
       "id": "baldi-plus",
@@ -48,7 +50,8 @@
       "description": "Isn't this just Raldi's Crack House? I sware it is.",
       "aliases": [
         "Baldi's Basics Plus"
-      ]
+      ],
+      "icon": "assets/page/games/icons/baldi-plus.webp"
     },
     {
       "id": "baldi-remaster",
@@ -58,7 +61,8 @@
       "description": "This is just baldi with some extra steps.",
       "aliases": [
         "Baldi's Basics Classic Remastered"
-      ]
+      ],
+      "icon": "assets/page/games/icons/baldi-remaster.webp"
     },
     {
       "id": "balls-and-bricks",
@@ -72,7 +76,8 @@
       "name": "Basket Random",
       "category": "games",
       "file": "guiavbie.html",
-      "description": "Ah, the absolute classic. I am very happy I was able to get this thing on the site."
+      "description": "Ah, the absolute classic. I am very happy I was able to get this thing on the site.",
+      "icon": "assets/page/games/icons/basket-random.webp"
     },
     {
       "id": "bendy",
@@ -83,7 +88,8 @@
       "aliases": [
         "Bendy and the Ink Machine",
         "BATIM"
-      ]
+      ],
+      "icon": "assets/page/games/icons/bendy.webp"
     },
     {
       "id": "blood-money",
@@ -93,21 +99,24 @@
       "description": "This game is very silly, it is enjoyable.",
       "aliases": [
         "Bloodmoney"
-      ]
+      ],
+      "icon": "assets/page/games/icons/blood-money.webp"
     },
     {
       "id": "boxing-random",
       "name": "Boxing Random",
       "category": "games",
       "file": "iopa.html",
-      "description": "Fight me like Mike Tyson, I hate the meteors in this."
+      "description": "Fight me like Mike Tyson, I hate the meteors in this.",
+      "icon": "assets/page/games/icons/boxing-random.webp"
     },
     {
       "id": "bridge-race",
       "name": "Bridge Race",
       "category": "games",
       "file": "lvkvuvjddfaqefuhoykpbjo.html",
-      "description": "Dude I literally have no idea why I even ported this onto here, this is complete brainrot."
+      "description": "Dude I literally have no idea why I even ported this onto here, this is complete brainrot.",
+      "icon": "assets/page/games/icons/bridge-race.webp"
     },
     {
       "id": "buckshot-roulette",
@@ -115,7 +124,8 @@
       "category": "gas",
       "file": "rmdcxnngcyobfbhyobvi.html",
       "description": "A wonderful game, I would definitely recommend a playthrough and especially multiple if you're bored.",
-      "featured": true
+      "featured": true,
+      "icon": "assets/page/games/icons/buckshot-roulette.webp"
     },
     {
       "id": "cappy-cafe",
@@ -129,7 +139,8 @@
       "name": "Celeste",
       "category": "gas",
       "file": "r.html",
-      "description": "The game bugs nearing the very end, I'm sorry about that. Regardless fun."
+      "description": "The game bugs nearing the very end, I'm sorry about that. Regardless fun.",
+      "icon": "assets/page/games/icons/celeste.webp"
     },
     {
       "id": "chop-it-up",
@@ -143,14 +154,16 @@
       "name": "Class of '09",
       "category": "gas",
       "file": "eywuebqmvrvmdgdoj.html",
-      "description": "Not sure how good this one is, never got interested enough to play thoroughly."
+      "description": "Not sure how good this one is, never got interested enough to play thoroughly.",
+      "icon": "assets/page/games/icons/class-of-09.webp"
     },
     {
       "id": "clover-pit",
       "name": "Clover Pit",
       "category": "gas",
       "file": "iduwssuflrmqokamtdoqnh.html",
-      "description": "This is a game about gambling! Go gamble and win big."
+      "description": "This is a game about gambling! Go gamble and win big.",
+      "icon": "assets/page/games/icons/clover-pit.webp"
     },
     {
       "id": "dead-plate",
@@ -160,7 +173,8 @@
       "description": "Become a waiter for this restaurant, they'll probably treat you well.",
       "aliases": [
         "Deadplate"
-      ]
+      ],
+      "icon": "assets/page/games/icons/dead-plate.webp"
     },
     {
       "id": "deltarune",
@@ -170,7 +184,8 @@
       "description": "I specially made a chapter-picker for this game, haven't played it myself but it's a banger.",
       "aliases": [
         "Deltarune Chapters"
-      ]
+      ],
+      "icon": "assets/page/games/icons/deltarune.webp"
     },
     {
       "id": "dont-take-this-cat-home",
@@ -180,14 +195,16 @@
       "description": "Surprisingly interesting text story game.",
       "aliases": [
         "Do NOT Take This Cat Home"
-      ]
+      ],
+      "icon": "assets/page/games/icons/dont-take-this-cat-home.webp"
     },
     {
       "id": "dragon-fist",
       "name": "Dragon Fist",
       "category": "games",
       "file": "ehbujiv.html",
-      "description": "This is ridiculous."
+      "description": "This is ridiculous.",
+      "icon": "assets/page/games/icons/dragon-fist.webp"
     },
     {
       "id": "duck-clicker",
@@ -201,7 +218,8 @@
       "name": "Dumb Ways to Die",
       "category": "games",
       "file": "gkpeurfunz.html",
-      "description": "Such an absolute classic, I remember playing this when I was super little."
+      "description": "Such an absolute classic, I remember playing this when I was super little.",
+      "icon": "assets/page/games/icons/dumb-ways-to-die.webp"
     },
     {
       "id": "dune-dash",
@@ -229,7 +247,8 @@
       "description": "Phone guys is doing a little too much foreshadowing.",
       "aliases": [
         "Five Nights at Freddy's 1"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-1.webp"
     },
     {
       "id": "fnaf-2",
@@ -239,7 +258,8 @@
       "description": "Was that the bite of 87?",
       "aliases": [
         "Five Nights at Freddy's 2"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-2.webp"
     },
     {
       "id": "fnaf-3",
@@ -249,7 +269,8 @@
       "description": "I always come back!!!",
       "aliases": [
         "Five Nights at Freddy's 3"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-3.webp"
     },
     {
       "id": "fnaf-4",
@@ -259,7 +280,8 @@
       "description": "My personal favorite out of the whole series.",
       "aliases": [
         "Five Nights at Freddy's 4"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-4.webp"
     },
     {
       "id": "fnaf-4-halloween-ed",
@@ -269,7 +291,8 @@
       "description": "Buckle yourself, it just got spookier.",
       "aliases": [
         "Five Nights at Freddy's 4 Halloween Edition"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-4-halloween-ed.webp"
     },
     {
       "id": "fnaf-world",
@@ -279,7 +302,8 @@
       "description": "What is this again?",
       "aliases": [
         "Five Nights at Freddy's World"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-world.webp"
     },
     {
       "id": "fnaf-pizza-sim",
@@ -290,7 +314,8 @@
       "aliases": [
         "Freddy Fazbear's Pizzeria Simulator",
         "FFPS"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-pizza-sim.webp"
     },
     {
       "id": "fnaf-sister-location",
@@ -300,7 +325,8 @@
       "description": "Father, it's me, Michael.",
       "aliases": [
         "Five Nights at Freddy's Sister Location"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-sister-location.webp"
     },
     {
       "id": "fnaf-ucn",
@@ -310,70 +336,80 @@
       "description": "RWQFSFASXC",
       "aliases": [
         "Ultimate Custom Night"
-      ]
+      ],
+      "icon": "assets/page/games/icons/fnaf-ucn.webp"
     },
     {
       "id": "getaway-shooter",
       "name": "Getaway Shooter",
       "category": "games",
       "file": "hjiopas.html",
-      "description": "A very fun game to play with a friend, very competitive."
+      "description": "A very fun game to play with a friend, very competitive.",
+      "icon": "assets/page/games/icons/getaway-shooter.webp"
     },
     {
       "id": "gun-mayhem",
       "name": "Gun Mayhem",
       "category": "games",
       "file": "kadcafhnuilunkih.html",
-      "description": "This game is very fun."
+      "description": "This game is very fun.",
+      "icon": "assets/page/games/icons/gun-mayhem.webp"
     },
     {
       "id": "gun-mayhem-2",
       "name": "Gun Mayhem 2",
       "category": "games",
       "file": "tvywounio.html",
-      "description": "This game is even more fun."
+      "description": "This game is even more fun.",
+      "icon": "assets/page/games/icons/gun-mayhem-2.webp"
     },
     {
       "id": "gun-mayhem-redux",
       "name": "Gun Mayhem Redux",
       "category": "games",
       "file": "bsgvios.html",
-      "description": "The redux is fun to revisit."
+      "description": "The redux is fun to revisit.",
+      "icon": "assets/page/games/icons/gun-mayhem-redux.webp"
     },
     {
       "id": "hollow-knight",
       "name": "Hollow Knight",
       "category": "gas",
       "file": "yamyc.html",
-      "description": "Might be ported a bit odd, but it works decently. I guess."
+      "description": "Might be ported a bit odd, but it works decently. I guess.",
+      "icon": "assets/page/games/icons/hollow-knight.webp"
     },
     {
       "id": "house-of-hazards",
       "name": "House of Hazards",
       "category": "games",
       "file": "szvjnmk.html",
-      "description": "Mess with your friends while they try to do their chores. No description from Matt yet."
+      "description": "Mess with your friends while they try to do their chores. No description from Matt yet.",
+      "icon": "assets/page/games/icons/house-of-hazards.webp"
     },
     {
       "id": "human-expenditure-program",
       "name": "Human Expenditure Program",
       "category": "gas",
       "file": "oadmhknhjmpecnc.html",
-      "description": "I have no idea what the hell this one is."
+      "description": "I have no idea what the hell this one is.",
+      "icon": "assets/page/games/icons/human-expenditure-program.webp"
     },
     {
       "id": "iron-lung",
       "name": "Iron Lung",
       "category": "gas",
       "file": "htrwpuffpvwehmzrnyxci.html",
-      "description": "Where is Markiplier at?"
+      "description": "Where is Markiplier at?",
+      "icon": "assets/page/games/icons/iron-lung.webp"
     },
     {
       "id": "kindergarten",
       "name": "Kindergarten",
       "category": "gas",
       "file": "mt.html",
-      "description": "I watched a playthrough of this on CoryXKenshin's, absolutely legendary."
+      "description": "I watched a playthrough of this on CoryXKenshin's, absolutely legendary.",
+      "icon": "assets/page/games/icons/kindergarten.webp"
     },
     {
       "id": "minesweeper",
@@ -383,28 +419,32 @@
       "description": "I LOVE MINESWEEPING.",
       "aliases": [
         "Minesweeper Plus"
-      ]
+      ],
+      "icon": "assets/page/games/icons/minesweeper.webp"
     },
     {
       "id": "peaks-of-yore",
       "name": "Peaks of Yore",
       "category": "gas",
       "file": "jkzmrfnxxptzeieykpc.html",
-      "description": "PEAK?!"
+      "description": "PEAK?!",
+      "icon": "assets/page/games/icons/peaks-of-yore.webp"
     },
     {
       "id": "people-playground",
       "name": "People Playground",
       "category": "gas",
       "file": "txguhutdbvmxrzqozfnuqdcc.html",
-      "description": "Pow pow bang bang. Make people explode and make funny contraptions, yay!"
+      "description": "Pow pow bang bang. Make people explode and make funny contraptions, yay!",
+      "icon": "assets/page/games/icons/people-playground.webp"
     },
     {
       "id": "pico-school",
       "name": "Pico School",
       "category": "games",
       "file": "wsefcvbhsblfidbngc.html",
-      "description": "Newgrounds was such an interesting platform, you know?"
+      "description": "Newgrounds was such an interesting platform, you know?",
+      "icon": "assets/page/games/icons/pico-school.webp"
     },
     {
       "id": "raldi",
@@ -415,7 +455,8 @@
       "aliases": [
         "Raldi's Crackhouse",
         "Baldi"
-      ]
+      ],
+      "icon": "assets/page/games/icons/raldi.webp"
     },
     {
       "id": "repo",
@@ -425,49 +466,56 @@
       "description": "Why would you even play this solo? Are you a chud.",
       "aliases": [
         "R.E.P.O."
-      ]
+      ],
+      "icon": "assets/page/games/icons/repo.webp"
     },
     {
       "id": "rooftop-run",
       "name": "Rooftop Run",
       "category": "games",
       "file": "bjs.html",
-      "description": "Brainless but kinda fun if you're desperately bored."
+      "description": "Brainless but kinda fun if you're desperately bored.",
+      "icon": "assets/page/games/icons/rooftop-run.webp"
     },
     {
       "id": "saihate-station",
       "name": "Saihate Station",
       "category": "gas",
       "file": "ydlpoidubyzn.html",
-      "description": "Never played this before, try it out and tell me about it."
+      "description": "Never played this before, try it out and tell me about it.",
+      "icon": "assets/page/games/icons/saihate-station.webp"
     },
     {
       "id": "sandtrix",
       "name": "Sandtrix",
       "category": "games",
       "file": "zghhj.html",
-      "description": "I love Tetris, now it's sand. This is satisfying."
+      "description": "I love Tetris, now it's sand. This is satisfying.",
+      "icon": "assets/page/games/icons/sandtrix.webp"
     },
     {
       "id": "schoolboy-runaway",
       "name": "Schoolboy Runaway",
       "category": "gas",
       "file": "eduibduj.html",
-      "description": "Dude, what even is this game?"
+      "description": "Dude, what even is this game?",
+      "icon": "assets/page/games/icons/schoolboy-runaway.webp"
     },
     {
       "id": "slope",
       "name": "Slope",
       "category": "games",
       "file": "ahjiopg.html",
-      "description": "Slope... but with some extra steps. Honestly makes it more enjoyable."
+      "description": "Slope... but with some extra steps. Honestly makes it more enjoyable.",
+      "icon": "assets/page/games/icons/slope.webp"
     },
     {
       "id": "soccer-random",
       "name": "Soccer Random",
       "category": "games",
       "file": "ghaujibnf.html",
-      "description": "Another lovely Random game, very fun with friends."
+      "description": "Another lovely Random game, very fun with friends.",
+      "icon": "assets/page/games/icons/soccer-random.webp"
     },
     {
       "id": "soft-and-wet",
@@ -484,14 +532,16 @@
       "name": "Tetris",
       "category": "games",
       "file": "thui.html",
-      "description": "I LOVE TETRIS AND IM A NERD!"
+      "description": "I LOVE TETRIS AND IM A NERD!",
+      "icon": "assets/page/games/icons/tetris.webp"
     },
     {
       "id": "ultrakill",
       "name": "ULTRAKILL",
       "category": "gas",
       "file": "fyebebclefubo.html",
-      "description": "Ough, only enjoyable with a plug-in mouse to be honest."
+      "description": "Ough, only enjoyable with a plug-in mouse to be honest.",
+      "icon": "assets/page/games/icons/ultrakill.webp"
     },
     {
       "id": "undertale",
@@ -505,21 +555,24 @@
       "name": "Volley Random",
       "category": "games",
       "file": "vahuioghia.html",
-      "description": "Basically impossible to get a strategy that works reliably in this. Nevertheless fun."
+      "description": "Basically impossible to get a strategy that works reliably in this. Nevertheless fun.",
+      "icon": "assets/page/games/icons/volley-random.webp"
     },
     {
       "id": "we-become-what-we-behold",
       "name": "We Become What We Behold",
       "category": "gas",
       "file": "cbjksf.html",
-      "description": "Guys, stop fighting!"
+      "description": "Guys, stop fighting!",
+      "icon": "assets/page/games/icons/we-become-what-we-behold.webp"
     },
     {
       "id": "yume-nikki",
       "name": "Yume Nikki",
       "category": "gas",
       "file": "mvrot.html",
-      "description": "I very much enjoy this game. But it's very confusing and getting into it is hard."
+      "description": "I very much enjoy this game. But it's very confusing and getting into it is hard.",
+      "icon": "assets/page/games/icons/yume-nikki.webp"
     }
   ]
 }

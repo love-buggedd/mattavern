@@ -45,3 +45,10 @@ Links are built as `site` + (`path`, or `defaultDir` + `file`), so a game in
 
 `npm run check:registry` lists broken entries and any page in `ports/external-ports/`
 that no entry points to.
+
+## Icons
+
+Card icons live in `assets/page/games/icons/<id>.webp` (256×256). Most come from the
+[gn-math covers](https://github.com/gn-math/covers) that match the ports, and the
+DELTARUNE logo from the port's own repo, and the Gun Mayhem, Dragon Fist and
+Rooftop Run art from twoplayergames.org. Games without an `icon` show a monogram.
