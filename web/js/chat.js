@@ -15,6 +15,7 @@
 //   last_read/{uid}/{channel or a_b}   time the user last read that room
 import { auth, db, session, TIMESTAMP, myProfileStamp, DEFAULT_NAME_COLOR } from "./firebase.js";
 import { icon, makePfpPlaceholder, fillAvatar } from "./util.js";
+import { asset } from "./registry.js";
 import { renderText, mentions, sameDay, clock, stamp, dayLabel } from "./chat-format.js";
 import {
   showProfileModal,
@@ -106,7 +107,7 @@ export const CHAT_TAB_HTML = `
       <button class="cx-rail-btn" data-mode-btn="dms" title="Direct messages">${ico("at", 22)}<i class="cx-pip"></i></button>
       <span class="cx-rail-sep"></span>
       <button class="cx-rail-btn" data-mode-btn="server" title="Mät Tavern">
-        <img src="https://mattavern.netlify.app/assets/mattavern.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'MT'}))">
+        <img src="${asset("assets/mattavern.png")}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'MT'}))">
         <i class="cx-pip"></i>
       </button>
     </nav>

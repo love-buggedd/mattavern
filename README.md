@@ -44,6 +44,10 @@ npm run dev      # local dev server
 npm run build    # production build into web/dist
 ```
 
+### Hosting
+- **Main site:** [mat-tavern.web.app](https://mat-tavern.web.app) on Firebase Hosting. Every push to `main` builds `web/` and deploys it with the `Firebase Hosting` GitHub Action, together with `assets/`. Pull requests get a temporary preview link. The action needs the `FIREBASE_SERVICE_ACCOUNT` repository secret.
+- **Game pages:** [mattavern.netlify.app](https://mattavern.netlify.app) on Netlify, which still builds the whole site from `netlify.toml`. Play links always open there, and `/ports/...` on the Firebase site redirects there.
+
 Firebase Realtime Database security rules are kept in `database.rules.json`. Paste them into the Firebase console (Realtime Database > Rules) to apply them.
 
 ## Credit

@@ -1,0 +1,60 @@
+# Builds the site and publishes it to Firebase Hosting (https://mat-tavern.web.app).
+# Game pages are not uploaded: they keep opening from https://mattavern.netlify.app.
+#
+# Needs one repository secret, FIREBASE_SERVICE_ACCOUNT: the full JSON of a
+# service account key for the mat-tavern Firebase project. Until it is added,
+# the deploy step is skipped and the build still runs as a check.
+name: Firebase Hosting
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  checks: write
+  pull-requests: write
+
+concurrency:
+  group: firebase-hosting-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build
+        run: |
+          npm ci --prefix web
+          npm run build --prefix web
+          cp -r assets web/dist/assets
+
+      - name: Check for deploy key
+        id: key
+        env:
+          KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -n "$KEY" ]; then echo "present=true" >> "$GITHUB_OUTPUT"; else
+            echo "::warning::FIREBASE_SERVICE_ACCOUNT secret is not set, so nothing was deployed."
+            echo "present=false" >> "$GITHUB_OUTPUT"; fi
+
+      # main goes live; a pull request gets a temporary preview link, posted as a comment.
+      - name: Deploy to Firebase Hosting
+        if: steps.key.outputs.present == 'true' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: mat-tavern
+          channelId: ${{ github.event_name == 'pull_request' && '' || 'live' }}
+          expires: 7d

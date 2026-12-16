@@ -5,7 +5,7 @@
 //          #/tools  #/tools/<toolId>       tools, optionally a specific one
 //          #/chat   #/profile
 import { auth, db, DEFAULT_NAME_COLOR } from "./firebase.js";
-import { CATEGORIES, CATEGORY_IDS, gameById } from "./registry.js";
+import { CATEGORIES, CATEGORY_IDS, gameById, asset } from "./registry.js";
 import { startRatings, stopRatings, markPlayed } from "./game-data.js";
 import { buildCategoryTab } from "./catalogue.js";
 import { openGameModal, closeGameModal } from "./game-modal.js";
@@ -27,7 +27,7 @@ export function buildShell() {
   root.innerHTML = `
     <header id="topbar">
       <a class="brand" href="#/games" title="Mät Tavern">
-        <img src="https://mattavern.netlify.app/assets/mattavern.png" alt="" onerror="this.remove()">
+        <img src="${asset("assets/mattavern.png")}" alt="" onerror="this.remove()">
         <span>Mät Tavern</span>
       </a>
       <nav id="tabs" aria-label="Sections">
