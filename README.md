@@ -2,7 +2,7 @@
 [![Google](https://img.shields.io/badge/hosted%20on-Google%20Sites-4285F4?logo=google&logoColor=white)](https://sites.google.com)
 ![Status](https://img.shields.io/badge/status-stable-purple)
 ![Supporters](https://img.shields.io/badge/supporters-4-orange)
-[![GitHub commit status](https://img.shields.io/github/commit-status/love-buggedd/quick-webporting/main/HEAD)](https://github.com/love-buggedd/mattavern)
+[![Last commit](https://img.shields.io/github/last-commit/love-buggedd/mattavern)](https://github.com/love-buggedd/mattavern/commits/main)
 
 This is the Mat Tavern repository and contains all of its assets for open-source usage and inspection.
 
@@ -34,10 +34,20 @@ All of these ports will be done exclusively by me.
 - Unity
 - Godot
 
+## Development
+The site lives in `web/` and is built with Vite. `node_modules/` and `web/dist/` are not committed; Netlify runs `npm ci` and `npm run build` on every deploy (see `netlify.toml`).
+
+```sh
+cd web
+npm ci
+npm run dev      # local dev server
+npm run build    # production build into web/dist
+```
+
+Firebase Realtime Database security rules are kept in `database.rules.json`. Paste them into the Firebase console (Realtime Database > Rules) to apply them.
+
 ## Credit
 Thank you [`gn-math`](https://github.com/genizy/web-port/tree/main) contributors for all the external web-ports.
-Credit to Anthropic's Claude for assisting in the backend's development when I got stumped.
-
 Credit to Anthropic's Claude for assisting in the backend's development when I got stumped.
 
 All other credit goes to Matt R. `love-buggedd`.

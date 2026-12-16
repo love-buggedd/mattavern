@@ -1,0 +1,152 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "users": {
+      "$username": {
+        "email": {
+          ".read": true,
+          ".write": false
+        },
+        "uid": {
+          ".read": "auth != null",
+          ".write": "auth != null && !data.exists() && newData.val() === auth.uid && root.child('users').child($username).child('email').val() === auth.token.email"
+        }
+      }
+    },
+
+    "uid_to_username": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 100"
+      }
+    },
+
+    "admins": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": false
+      }
+    },
+
+    "profiles": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChild('displayUsername')",
+        "displayUsername": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40"
+        },
+        "pfp": {
+          ".validate": "newData.isString() && newData.val().length <= 2000"
+        },
+        "nameColor": {
+          ".validate": "newData.isString() && newData.val().matches(/^#[0-9a-fA-F]{6}$/)"
+        },
+        "bio": {
+          ".validate": "newData.isString() && newData.val().length <= 300"
+        },
+        "usernameHistory": {
+          "$i": {
+            ".validate": "newData.isString() && newData.val().length <= 100"
+          }
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+
+    "messages": {
+      "universal": {
+        ".read": "auth != null",
+        ".indexOn": ["time"],
+        "$msgId": {
+          ".write": "auth != null && ((!data.exists() && newData.exists()) || (data.exists() && !newData.exists() && root.child('admins').child(auth.uid).val() === true))",
+          ".validate": "newData.hasChildren(['uid', 'displayUsername', 'text', 'time'])",
+          "uid": { ".validate": "newData.val() === auth.uid" },
+          "displayUsername": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 100" },
+          "nameColor": { ".validate": "newData.isString() && newData.val().length <= 7" },
+          "pfp": { ".validate": "newData.isString() && newData.val().length <= 2000" },
+          "text": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 500" },
+          "time": { ".validate": "newData.isNumber() && newData.val() <= now" },
+          "$other": { ".validate": false }
+        }
+      }
+    },
+
+    "dms": {
+      "$convId": {
+        ".read": "auth != null && ($convId.beginsWith(auth.uid + '_') || $convId.endsWith('_' + auth.uid))",
+        "participants": {
+          "$p": {
+            ".write": "auth != null && ($convId.beginsWith(auth.uid + '_') || $convId.endsWith('_' + auth.uid))",
+            ".validate": "newData.val() === true && ($convId.beginsWith($p + '_') || $convId.endsWith('_' + $p))"
+          }
+        },
+        "lastMessage": {
+          ".write": "auth != null && ($convId.beginsWith(auth.uid + '_') || $convId.endsWith('_' + auth.uid))",
+          ".validate": "newData.isString() && newData.val().length <= 500"
+        },
+        "lastTime": {
+          ".write": "auth != null && ($convId.beginsWith(auth.uid + '_') || $convId.endsWith('_' + auth.uid))",
+          ".validate": "newData.isNumber() && newData.val() <= now"
+        },
+        "messages": {
+          ".indexOn": ["time"],
+          "$msgId": {
+            ".write": "auth != null && ((!data.exists() && newData.exists() && ($convId.beginsWith(auth.uid + '_') || $convId.endsWith('_' + auth.uid))) || (data.exists() && !newData.exists() && root.child('admins').child(auth.uid).val() === true))",
+            ".validate": "newData.hasChildren(['uid', 'displayUsername', 'text', 'time'])",
+            "uid": { ".validate": "newData.val() === auth.uid" },
+            "displayUsername": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 100" },
+            "nameColor": { ".validate": "newData.isString() && newData.val().length <= 7" },
+            "pfp": { ".validate": "newData.isString() && newData.val().length <= 2000" },
+            "text": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 500" },
+            "time": { ".validate": "newData.isNumber() && newData.val() <= now" },
+            "$other": { ".validate": false }
+          }
+        }
+      }
+    },
+
+    "game_ratings": {
+      ".read": "auth != null",
+      "$gameId": {
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 5 && newData.val() % 1 === 0"
+        }
+      }
+    },
+
+    "game_comments": {
+      ".read": "auth != null",
+      "$gameId": {
+        ".indexOn": ["time"],
+        "$commentId": {
+          ".write": "auth != null && ((!data.exists() && newData.exists()) || (data.exists() && !newData.exists() && (data.child('uid').val() === auth.uid || root.child('admins').child(auth.uid).val() === true)))",
+          ".validate": "newData.hasChildren(['uid', 'text', 'time'])",
+          "uid": { ".validate": "newData.val() === auth.uid" },
+          "displayUsername": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 100" },
+          "nameColor": { ".validate": "newData.isString() && newData.val().length <= 7" },
+          "pfp": { ".validate": "newData.isString() && newData.val().length <= 2000" },
+          "text": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 500" },
+          "time": { ".validate": "newData.isNumber() && newData.val() <= now" },
+          "$other": { ".validate": false }
+        }
+      }
+    },
+
+    "user_dms": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$convId": {
+          ".write": "auth != null && ($convId.beginsWith(auth.uid + '_') || $convId.endsWith('_' + auth.uid)) && ($convId.beginsWith($uid + '_') || $convId.endsWith('_' + $uid))",
+          ".validate": "newData.val() === true"
+        }
+      }
+    }
+  }
+}
