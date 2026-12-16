@@ -203,7 +203,8 @@
       "name": "Dragon Fist",
       "category": "games",
       "file": "ehbujiv.html",
-      "description": "This is ridiculous."
+      "description": "This is ridiculous.",
+      "icon": "assets/page/games/icons/dragon-fist.webp"
     },
     {
       "id": "duck-clicker",
@@ -351,21 +352,24 @@
       "name": "Gun Mayhem",
       "category": "games",
       "file": "kadcafhnuilunkih.html",
-      "description": "This game is very fun."
+      "description": "This game is very fun.",
+      "icon": "assets/page/games/icons/gun-mayhem.webp"
     },
     {
       "id": "gun-mayhem-2",
       "name": "Gun Mayhem 2",
       "category": "games",
       "file": "tvywounio.html",
-      "description": "This game is even more fun."
+      "description": "This game is even more fun.",
+      "icon": "assets/page/games/icons/gun-mayhem-2.webp"
     },
     {
       "id": "gun-mayhem-redux",
       "name": "Gun Mayhem Redux",
       "category": "games",
       "file": "bsgvios.html",
-      "description": "The redux is fun to revisit."
+      "description": "The redux is fun to revisit.",
+      "icon": "assets/page/games/icons/gun-mayhem-redux.webp"
     },
     {
       "id": "hollow-knight",
@@ -470,7 +474,8 @@
       "name": "Rooftop Run",
       "category": "games",
       "file": "bjs.html",
-      "description": "Brainless but kinda fun if you're desperately bored."
+      "description": "Brainless but kinda fun if you're desperately bored.",
+      "icon": "assets/page/games/icons/rooftop-run.webp"
     },
     {
       "id": "saihate-station",
