@@ -1,0 +1,525 @@
+{
+  "$comment": "Mat Tavern game registry. Add a game by dropping its page into ports/external-ports/ and adding an entry here. See web/registry/README.md.",
+  "site": "https://mattavern.netlify.app/",
+  "defaultDir": "ports/external-ports/",
+  "categories": {
+    "games": {
+      "label": "Games",
+      "blurb": "Arcade and browser games to kill a few minutes.",
+      "heading": "All games"
+    },
+    "gas": {
+      "label": "Gas",
+      "blurb": "Bigger titles from Steam, itch.io, Epic and friends.",
+      "heading": "All Gas games"
+    },
+    "groove": {
+      "label": "Groove",
+      "blurb": "Emulators and fantasy consoles: PICO-8, GameCube and more.",
+      "heading": "All emulators"
+    }
+  },
+  "games": [
+    {
+      "id": "adgac",
+      "name": "ADGAC",
+      "category": "gas",
+      "file": "lprktbhxokaetxuhnh.html",
+      "description": "I don't even know what this is. - Matt",
+      "aliases": [
+        "A Difficult Game About Climbing"
+      ]
+    },
+    {
+      "id": "anton-blast",
+      "name": "Anton Blast",
+      "category": "gas",
+      "file": "xxj.html",
+      "description": "Pretty sure this is a platformer game about a brutish dude.",
+      "aliases": [
+        "Antonblast"
+      ]
+    },
+    {
+      "id": "baldi-plus",
+      "name": "Baldi Plus",
+      "category": "gas",
+      "file": "mhybkqfjutvztmwsrcvlh.html",
+      "description": "Isn't this just Raldi's Crack House? I sware it is.",
+      "aliases": [
+        "Baldi's Basics Plus"
+      ]
+    },
+    {
+      "id": "baldi-remaster",
+      "name": "Baldi Remaster",
+      "category": "gas",
+      "file": "dspea.html",
+      "description": "This is just baldi with some extra steps.",
+      "aliases": [
+        "Baldi's Basics Classic Remastered"
+      ]
+    },
+    {
+      "id": "balls-and-bricks",
+      "name": "Balls and Bricks",
+      "category": "games",
+      "file": "shajlo.html",
+      "description": "Genuinely gets hard after a while, definitely something you play while turning off your brain."
+    },
+    {
+      "id": "basket-random",
+      "name": "Basket Random",
+      "category": "games",
+      "file": "guiavbie.html",
+      "description": "Ah, the absolute classic. I am very happy I was able to get this thing on the site."
+    },
+    {
+      "id": "bendy",
+      "name": "Bendy",
+      "category": "gas",
+      "file": "voqqslhfqwrgjesmoskvf.html",
+      "description": "Literally the entire game of Bendy and the Ink Machine. How?",
+      "aliases": [
+        "Bendy and the Ink Machine",
+        "BATIM"
+      ]
+    },
+    {
+      "id": "blood-money",
+      "name": "Blood Money",
+      "category": "gas",
+      "file": "ezfuhixglg.html",
+      "description": "This game is very silly, it is enjoyable.",
+      "aliases": [
+        "Bloodmoney"
+      ]
+    },
+    {
+      "id": "boxing-random",
+      "name": "Boxing Random",
+      "category": "games",
+      "file": "iopa.html",
+      "description": "Fight me like Mike Tyson, I hate the meteors in this."
+    },
+    {
+      "id": "bridge-race",
+      "name": "Bridge Race",
+      "category": "games",
+      "file": "lvkvuvjddfaqefuhoykpbjo.html",
+      "description": "Dude I literally have no idea why I even ported this onto here, this is complete brainrot."
+    },
+    {
+      "id": "buckshot-roulette",
+      "name": "Buckshot Roulette",
+      "category": "gas",
+      "file": "rmdcxnngcyobfbhyobvi.html",
+      "description": "A wonderful game, I would definitely recommend a playthrough and especially multiple if you're bored.",
+      "featured": true
+    },
+    {
+      "id": "cappy-cafe",
+      "name": "Cappy Cafe",
+      "category": "games",
+      "file": "wctvyopiopsvhuio.html",
+      "description": "Didn't expect it, but this is genuinely a cozy game to play. Very low effort and yet pretty satisfying."
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste",
+      "category": "gas",
+      "file": "r.html",
+      "description": "The game bugs nearing the very end, I'm sorry about that. Regardless fun."
+    },
+    {
+      "id": "chop-it-up",
+      "name": "Chop It Up",
+      "category": "games",
+      "file": "cupavopvoiosgabji.html",
+      "description": "Just a driving game, requires zero thinking at all so it's pretty fun if you're bored."
+    },
+    {
+      "id": "class-of-09",
+      "name": "Class of '09",
+      "category": "gas",
+      "file": "eywuebqmvrvmdgdoj.html",
+      "description": "Not sure how good this one is, never got interested enough to play thoroughly."
+    },
+    {
+      "id": "clover-pit",
+      "name": "Clover Pit",
+      "category": "gas",
+      "file": "iduwssuflrmqokamtdoqnh.html",
+      "description": "This is a game about gambling! Go gamble and win big."
+    },
+    {
+      "id": "dead-plate",
+      "name": "Dead Plate",
+      "category": "gas",
+      "file": "exzuyfiiruktyohwh.html",
+      "description": "Become a waiter for this restaurant, they'll probably treat you well.",
+      "aliases": [
+        "Deadplate"
+      ]
+    },
+    {
+      "id": "deltarune",
+      "name": "DELTARUNE",
+      "category": "gas",
+      "file": "hbibw.html",
+      "description": "I specially made a chapter-picker for this game, haven't played it myself but it's a banger.",
+      "aliases": [
+        "Deltarune Chapters"
+      ]
+    },
+    {
+      "id": "dont-take-this-cat-home",
+      "name": "Don't Take This Cat Home",
+      "category": "gas",
+      "file": "s.html",
+      "description": "Surprisingly interesting text story game.",
+      "aliases": [
+        "Do NOT Take This Cat Home"
+      ]
+    },
+    {
+      "id": "dragon-fist",
+      "name": "Dragon Fist",
+      "category": "games",
+      "file": "ehbujiv.html",
+      "description": "This is ridiculous."
+    },
+    {
+      "id": "duck-clicker",
+      "name": "Duck Clicker",
+      "category": "games",
+      "file": "tgerfhjnuik.html",
+      "description": "Another silly clicker game, it's as fun as the rest. Well... maybe more because of the ducks."
+    },
+    {
+      "id": "dumb-ways-to-die",
+      "name": "Dumb Ways to Die",
+      "category": "games",
+      "file": "gkpeurfunz.html",
+      "description": "Such an absolute classic, I remember playing this when I was super little."
+    },
+    {
+      "id": "dune-dash",
+      "name": "Dune Dash",
+      "category": "games",
+      "file": "huiogahbgijanga.html",
+      "description": "A goated game you can play when you're bored, specially added for Jesse.",
+      "featured": true,
+      "banner": "assets/page/games/dune-dash.png",
+      "summary": "A rhythm-based desert runner where you control a ball gliding over dunes.",
+      "icon": "assets/page/games/dune-dash.png"
+    },
+    {
+      "id": "fnae",
+      "name": "FNAE",
+      "category": "gas",
+      "file": "gjmjmbgdkxfhtcjftzqzir.html",
+      "description": "Literally the worst game ever. Nevertheless, it's on here for some... reason."
+    },
+    {
+      "id": "fnaf-1",
+      "name": "FNAF 1",
+      "category": "gas",
+      "file": "nllkxxdrwdcchhfsnt.html",
+      "description": "Phone guys is doing a little too much foreshadowing.",
+      "aliases": [
+        "Five Nights at Freddy's 1"
+      ]
+    },
+    {
+      "id": "fnaf-2",
+      "name": "FNAF 2",
+      "category": "gas",
+      "file": "rc.html",
+      "description": "Was that the bite of 87?",
+      "aliases": [
+        "Five Nights at Freddy's 2"
+      ]
+    },
+    {
+      "id": "fnaf-3",
+      "name": "FNAF 3",
+      "category": "gas",
+      "file": "gpapkmmfprdsnzmdyrj.html",
+      "description": "I always come back!!!",
+      "aliases": [
+        "Five Nights at Freddy's 3"
+      ]
+    },
+    {
+      "id": "fnaf-4",
+      "name": "FNAF 4",
+      "category": "gas",
+      "file": "y.html",
+      "description": "My personal favorite out of the whole series.",
+      "aliases": [
+        "Five Nights at Freddy's 4"
+      ]
+    },
+    {
+      "id": "fnaf-4-halloween-ed",
+      "name": "FNAF 4: Halloween Ed.",
+      "category": "gas",
+      "file": "ldknouazxagjmellnrfaji.html",
+      "description": "Buckle yourself, it just got spookier.",
+      "aliases": [
+        "Five Nights at Freddy's 4 Halloween Edition"
+      ]
+    },
+    {
+      "id": "fnaf-world",
+      "name": "FNAF World",
+      "category": "gas",
+      "file": "uzpfdcrsagpfuprgsj.html",
+      "description": "What is this again?",
+      "aliases": [
+        "Five Nights at Freddy's World"
+      ]
+    },
+    {
+      "id": "fnaf-pizza-sim",
+      "name": "FNAF: Pizza Sim",
+      "category": "gas",
+      "file": "gjcgrysvapjcfgwnzoofo.html",
+      "description": "I'm proud of you.",
+      "aliases": [
+        "Freddy Fazbear's Pizzeria Simulator",
+        "FFPS"
+      ]
+    },
+    {
+      "id": "fnaf-sister-location",
+      "name": "FNAF: Sister Location",
+      "category": "gas",
+      "file": "xelvomnn.html",
+      "description": "Father, it's me, Michael.",
+      "aliases": [
+        "Five Nights at Freddy's Sister Location"
+      ]
+    },
+    {
+      "id": "fnaf-ucn",
+      "name": "FNAF: UCN",
+      "category": "gas",
+      "file": "dedyfchzvbxducqmuxpv.html",
+      "description": "RWQFSFASXC",
+      "aliases": [
+        "Ultimate Custom Night"
+      ]
+    },
+    {
+      "id": "getaway-shooter",
+      "name": "Getaway Shooter",
+      "category": "games",
+      "file": "hjiopas.html",
+      "description": "A very fun game to play with a friend, very competitive."
+    },
+    {
+      "id": "gun-mayhem",
+      "name": "Gun Mayhem",
+      "category": "games",
+      "file": "kadcafhnuilunkih.html",
+      "description": "This game is very fun."
+    },
+    {
+      "id": "gun-mayhem-2",
+      "name": "Gun Mayhem 2",
+      "category": "games",
+      "file": "tvywounio.html",
+      "description": "This game is even more fun."
+    },
+    {
+      "id": "gun-mayhem-redux",
+      "name": "Gun Mayhem Redux",
+      "category": "games",
+      "file": "bsgvios.html",
+      "description": "The redux is fun to revisit."
+    },
+    {
+      "id": "hollow-knight",
+      "name": "Hollow Knight",
+      "category": "gas",
+      "file": "yamyc.html",
+      "description": "Might be ported a bit odd, but it works decently. I guess."
+    },
+    {
+      "id": "house-of-hazards",
+      "name": "House of Hazards",
+      "category": "games",
+      "file": "szvjnmk.html",
+      "description": "Mess with your friends while they try to do their chores. No description from Matt yet."
+    },
+    {
+      "id": "human-expenditure-program",
+      "name": "Human Expenditure Program",
+      "category": "gas",
+      "file": "oadmhknhjmpecnc.html",
+      "description": "I have no idea what the hell this one is."
+    },
+    {
+      "id": "iron-lung",
+      "name": "Iron Lung",
+      "category": "gas",
+      "file": "htrwpuffpvwehmzrnyxci.html",
+      "description": "Where is Markiplier at?"
+    },
+    {
+      "id": "kindergarten",
+      "name": "Kindergarten",
+      "category": "gas",
+      "file": "mt.html",
+      "description": "I watched a playthrough of this on CoryXKenshin's, absolutely legendary."
+    },
+    {
+      "id": "minesweeper",
+      "name": "Minesweeper",
+      "category": "games",
+      "file": "xhcsjmkfdznflljsavk.html",
+      "description": "I LOVE MINESWEEPING.",
+      "aliases": [
+        "Minesweeper Plus"
+      ]
+    },
+    {
+      "id": "peaks-of-yore",
+      "name": "Peaks of Yore",
+      "category": "gas",
+      "file": "jkzmrfnxxptzeieykpc.html",
+      "description": "PEAK?!"
+    },
+    {
+      "id": "people-playground",
+      "name": "People Playground",
+      "category": "gas",
+      "file": "txguhutdbvmxrzqozfnuqdcc.html",
+      "description": "Pow pow bang bang. Make people explode and make funny contraptions, yay!"
+    },
+    {
+      "id": "pico-school",
+      "name": "Pico School",
+      "category": "games",
+      "file": "wsefcvbhsblfidbngc.html",
+      "description": "Newgrounds was such an interesting platform, you know?"
+    },
+    {
+      "id": "raldi",
+      "name": "Raldi",
+      "category": "gas",
+      "file": "dlryazywezvr.html",
+      "description": "Oh! This one is Raldi and not Baldi Plus, well I'm not gonna fix that description.",
+      "aliases": [
+        "Raldi's Crackhouse",
+        "Baldi"
+      ]
+    },
+    {
+      "id": "repo",
+      "name": "REPO",
+      "category": "gas",
+      "file": "xifhvwwglvigdpiloyfcny.html",
+      "description": "Why would you even play this solo? Are you a chud.",
+      "aliases": [
+        "R.E.P.O."
+      ]
+    },
+    {
+      "id": "rooftop-run",
+      "name": "Rooftop Run",
+      "category": "games",
+      "file": "bjs.html",
+      "description": "Brainless but kinda fun if you're desperately bored."
+    },
+    {
+      "id": "saihate-station",
+      "name": "Saihate Station",
+      "category": "gas",
+      "file": "ydlpoidubyzn.html",
+      "description": "Never played this before, try it out and tell me about it."
+    },
+    {
+      "id": "sandtrix",
+      "name": "Sandtrix",
+      "category": "games",
+      "file": "zghhj.html",
+      "description": "I love Tetris, now it's sand. This is satisfying."
+    },
+    {
+      "id": "schoolboy-runaway",
+      "name": "Schoolboy Runaway",
+      "category": "gas",
+      "file": "eduibduj.html",
+      "description": "Dude, what even is this game?"
+    },
+    {
+      "id": "slope",
+      "name": "Slope",
+      "category": "games",
+      "file": "ahjiopg.html",
+      "description": "Slope... but with some extra steps. Honestly makes it more enjoyable."
+    },
+    {
+      "id": "soccer-random",
+      "name": "Soccer Random",
+      "category": "games",
+      "file": "ghaujibnf.html",
+      "description": "Another lovely Random game, very fun with friends."
+    },
+    {
+      "id": "soft-and-wet",
+      "name": "Soft & Wet",
+      "category": "gas",
+      "file": "hibscdfnxjiqvwszwn.html",
+      "description": "I love fishing! Please guys the title is just misleading. It's so cute...",
+      "aliases": [
+        "Soft and Wet"
+      ]
+    },
+    {
+      "id": "tetris",
+      "name": "Tetris",
+      "category": "games",
+      "file": "thui.html",
+      "description": "I LOVE TETRIS AND IM A NERD!"
+    },
+    {
+      "id": "ultrakill",
+      "name": "ULTRAKILL",
+      "category": "gas",
+      "file": "fyebebclefubo.html",
+      "description": "Ough, only enjoyable with a plug-in mouse to be honest."
+    },
+    {
+      "id": "undertale",
+      "name": "Undertale",
+      "category": "gas",
+      "file": "aubkfkp.html",
+      "description": "What a goated game I say, although a little slow in my opinion."
+    },
+    {
+      "id": "volley-random",
+      "name": "Volley Random",
+      "category": "games",
+      "file": "vahuioghia.html",
+      "description": "Basically impossible to get a strategy that works reliably in this. Nevertheless fun."
+    },
+    {
+      "id": "we-become-what-we-behold",
+      "name": "We Become What We Behold",
+      "category": "gas",
+      "file": "cbjksf.html",
+      "description": "Guys, stop fighting!"
+    },
+    {
+      "id": "yume-nikki",
+      "name": "Yume Nikki",
+      "category": "gas",
+      "file": "mvrot.html",
+      "description": "I very much enjoy this game. But it's very confusing and getting into it is hard."
+    }
+  ]
+}
