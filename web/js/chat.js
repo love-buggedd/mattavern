@@ -83,6 +83,7 @@ const state = {
   latest: {}, // room key -> { time, uid }
   dmConvs: new Set(),
   presence: {}, // uid -> { online, lastSeen }
+  members: new Set(), // every registered member who has signed in (members/{uid})
   offs: [], // functions that detach global listeners
   myConnRef: null,
 };
@@ -797,8 +798,13 @@ function renderMembers() {
   if (!state.tab) return;
   const { members } = els();
   const room = state.room;
-  let uids = Object.keys(state.presence);
+  let uids = [...new Set([...state.members, ...Object.keys(state.presence)])];
   if (room?.kind === "dm") uids = room.convId.split("_");
+  // Skip accounts with no profile (deleted accounts leave nothing to show).
+  uids = uids.filter((u) => {
+    const p = cachedProfile(u);
+    return !p || p.displayUsername;
+  });
   const online = uids.filter((u) => state.presence[u]?.online);
   const offline = uids.filter((u) => !state.presence[u]?.online);
   const byName = (a, b) =>
@@ -1053,6 +1059,17 @@ export function startDMListener(user) {
   connected.on("value", onConn);
   state.offs.push(() => connected.off("value", onConn));
 
+  // Member directory: everyone adds themselves on sign-in, so the list fills
+  // itself as people open the site. Only uids are stored here, never emails.
+  db.ref(`members/${me}`).set(true).catch(() => {});
+  const membersRef = db.ref("members");
+  const onMembers = (snap) => {
+    state.members = new Set(Object.keys(snap.val() || {}));
+    queueMembers();
+  };
+  membersRef.on("value", onMembers, () => {});
+  state.offs.push(() => membersRef.off("value", onMembers));
+
   const all = db.ref("presence");
   const onPresence = (snap) => {
     const out = {};
@@ -1220,6 +1237,7 @@ export function resetChat() {
     latest: {},
     dmConvs: new Set(),
     presence: {},
+    members: new Set(),
     myConnRef: null,
   });
   started = false;
