@@ -1,0 +1,266 @@
+/* --- Profile Tab --- */
+#profile-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100svh - var(--topbar-h));
+  padding: 2rem var(--gutter);
+  box-sizing: border-box;
+}
+
+#profile-card {
+  width: 100%;
+  max-width: 460px;
+  background: var(--primary);
+  border: 1px solid var(--secondary);
+  border-radius: 24px;
+  backdrop-filter: blur(16px);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+#profile-preview {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--secondary);
+}
+
+#profile-pfp-wrap {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--quarternary);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.2);
+}
+
+#profile-preview-name {
+  color: #d24cff;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+  letter-spacing: 0.02em;
+}
+
+#profile-preview-email {
+  color: rgba(255, 255, 255, 0.25);
+  font-size: 0.78rem;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+#profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.profile-label {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+#profile-pfp-input,
+#profile-username-input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--quarternary);
+  border-radius: 9999px;
+  color: var(--tertiary);
+  font-family: "Ubuntu Mono", monospace;
+  font-size: 0.95rem;
+  padding: 0.55rem 1.1rem;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  caret-color: #fff;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+#profile-pfp-input:focus,
+#profile-username-input:focus {
+  border-color: rgba(210, 76, 255, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+#profile-pfp-input::placeholder,
+#profile-username-input::placeholder {
+  color: var(--quarternary);
+}
+
+#profile-username-history {
+  color: rgba(255, 255, 255, 0.2);
+  font-size: 0.72rem;
+  margin: 0;
+  padding: 0 0.25rem;
+  letter-spacing: 0.02em;
+}
+
+#profile-color-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.color-swatch {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease;
+  flex-shrink: 0;
+}
+
+.color-swatch:hover {
+  transform: scale(1.2);
+}
+.color-swatch.selected {
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+#profile-color-custom-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+#profile-color-hex {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--quarternary);
+  border-radius: 9999px;
+  color: var(--tertiary);
+  font-family: "Ubuntu Mono", monospace;
+  font-size: 0.82rem;
+  padding: 0.3rem 0.75rem;
+  outline: none;
+  width: 88px;
+  caret-color: #fff;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+#profile-color-hex:focus {
+  border-color: rgba(210, 76, 255, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+#profile-color-hex::placeholder {
+  color: var(--quarternary);
+}
+
+#profile-color-custom {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--quarternary);
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+  overflow: hidden;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+#profile-color-custom:hover {
+  transform: scale(1.2);
+}
+#profile-color-custom::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+#profile-color-custom::-webkit-color-swatch {
+  border: none;
+  border-radius: 50%;
+}
+
+#profile-bio-input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--quarternary);
+  border-radius: 12px;
+  color: var(--tertiary);
+  font-family: "Ubuntu Mono", monospace;
+  font-size: 0.9rem;
+  padding: 0.75rem 1rem;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  min-height: 90px;
+  caret-color: #fff;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+#profile-bio-input:focus {
+  border-color: rgba(210, 76, 255, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+#profile-bio-input::placeholder {
+  color: var(--quarternary);
+}
+
+#profile-bio-count {
+  color: rgba(255, 255, 255, 0.2);
+  font-size: 0.72rem;
+  text-align: right;
+  margin: 0;
+}
+
+#profile-save-btn {
+  background-color: #d24cff;
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  padding: 0.6rem;
+  font-family: "Ubuntu Mono", monospace;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+#profile-save-btn:hover {
+  background-color: #a435ff;
+  transform: scale(1.02);
+}
+#profile-save-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+#profile-msg {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.8rem;
+  text-align: center;
+  margin: 0;
+  min-height: 1em;
+}

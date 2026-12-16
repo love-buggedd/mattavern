@@ -4,6 +4,8 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "vite",
+    "check:registry": "node scripts/check-registry.mjs",
+    "prebuild": "node scripts/check-registry.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },
