@@ -17,7 +17,7 @@ Mat Tavern is a web-porting hub that's used by my personal friends and myself. I
 - Wheel
     > A customizable wheel that you can spin for random selection, by default has all available games.
 - Chatroom
-    > Allows other Mat Tavern users to communicate with you in a universal chat and DM you if they choose.
+    > Text channels (#general, #games, #off-topic) and DMs with replies, reactions, edits, typing indicators, unread markers and an online member list.
 
 ### Future Features
 All of these ports will be done exclusively by me.

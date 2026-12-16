@@ -11,7 +11,7 @@ import { buildCategoryTab } from "./catalogue.js";
 import { openGameModal, closeGameModal } from "./game-modal.js";
 import { initSearch } from "./search.js";
 import { buildToolsTab } from "./tools/index.js";
-import { CHAT_TAB_HTML, setupChatTab, initChatTab } from "./chat.js";
+import { CHAT_TAB_HTML, setupChatTab, initChatTab, onChatShown, goOffline } from "./chat.js";
 import { PROFILE_TAB_HTML, initProfileTab } from "./profile.js";
 import { icon, fillAvatar } from "./util.js";
 
@@ -78,6 +78,7 @@ export function buildShell() {
         chatStarted = true;
         initChatTab(chatEl);
       }
+      onChatShown();
     },
   });
 
@@ -182,7 +183,10 @@ export function buildShell() {
   const search = initSearch(navigate);
   root.querySelector("#search-trigger").addEventListener("click", search.open);
 
-  root.querySelector("#logout-button").addEventListener("click", () => auth.signOut());
+  root.querySelector("#logout-button").addEventListener("click", async () => {
+    await goOffline();
+    auth.signOut();
+  });
 
   startRatings();
   route();
