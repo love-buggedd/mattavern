@@ -1,7 +1,13 @@
 // Game registry: the data in ../registry/games.json, with links resolved.
 import data from "../registry/games.json";
 
-export const SITE = data.site;
+// Served from Netlify (production or a deploy preview):
+// resolve against this origin so previews show their own assets. Anywhere else
+// (local dev, or the single-file build opened on its own), fall back to the live site.
+const HERE = typeof location !== "undefined" ? location : null;
+const SAME_ORIGIN =
+  HERE && /(^|\.)netlify\.app$|^localhost$|^127\.0\.0\.1$/.test(HERE.hostname);
+export const SITE = SAME_ORIGIN ? HERE.origin + "/" : data.site;
 export const CATEGORIES = data.categories;
 export const CATEGORY_IDS = Object.keys(data.categories);
 
