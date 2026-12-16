@@ -1,6 +1,6 @@
 // Ratings, comments and "recently played", per game id.
 //
-// Firebase paths (rules in firebase/game-rules.json):
+// Firebase paths (rules in database.rules.json at the repo root):
 //   game_ratings/{gameId}/{uid}       -> 1..5
 //   game_comments/{gameId}/{pushId}   -> { uid, displayUsername, nameColor, pfp, text, time }
 import { auth, db, TIMESTAMP, myProfileStamp } from "./firebase.js";
@@ -90,7 +90,11 @@ export function watchComments(gameId, onList, onError) {
 
 export async function postComment(gameId, text) {
   const stamp = await myProfileStamp();
-  return db.ref(`game_comments/${gameId}`).push({ ...stamp, text, time: TIMESTAMP });
+  // Keep within the database rules: pfp up to 2000 chars, name up to 100, nameColor a #rrggbb hex.
+  if (stamp.pfp.length > 2000) stamp.pfp = "";
+  stamp.displayUsername = stamp.displayUsername.slice(0, 100);
+  if (!/^#[0-9a-fA-F]{6}$/.test(stamp.nameColor)) delete stamp.nameColor;
+  return db.ref(`game_comments/${gameId}`).push({ ...stamp, text: text.slice(0, 500), time: TIMESTAMP });
 }
 
 export function deleteComment(gameId, key) {
